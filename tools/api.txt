@@ -1,0 +1,138 @@
+﻿===== config.py
+APP_ID = "DesktopPet"
+APP_NAME = "桌面宠物"
+def _data_dir() -> Path:
+DATA_DIR = _data_dir()
+CONFIG_PATH = DATA_DIR / "config.json"
+STATE_PATH = DATA_DIR / "state.json"
+LOG_PATH = DATA_DIR / "pet.log"
+def _read_json(path: Path) -> dict:
+def _write_json(path: Path, data: dict) -> None:
+def load_config() -> dict:
+def save_config(cfg: dict) -> None:
+def load_state() -> dict:
+def save_state(data: dict) -> None:
+===== stats.py
+MAX_VALUE = 100.0
+OFFLINE_CAP_SECONDS = 10 * 3600
+DECAY_PER_HOUR = {"satiety": 100 / 7.0, "mood": 100 / 9.0, "energy": 100 / 16.0}
+SLEEP_RECOVER_PER_HOUR = 100 / 1.5   # 睡觉回精力：约 1.5 小时回满
+def _clamp(v: float) -> float:
+class Stats:
+    def exp_need(self) -> int:
+    def add_exp(self, amount: int) -> bool:
+    def update(self, dt: float, sleeping: bool) -> None:
+    def apply_offline(self, seconds: float) -> None:
+    def days_together(self) -> int:
+    def love_stage(self) -> str:
+    def love_days(self) -> int:
+    def mood_word(self) -> str:
+    def to_dict(self) -> dict:
+    def from_dict(cls, data: dict) -> "Stats":
+===== ui.py
+BG = "#FFF9F0"
+CARD = "#FFFFFF"
+BORDER = "#EADCC8"
+TEXT = "#4A3B30"
+SUB = "#9A8574"
+ACCENT = "#F2A45C"
+BAR_BG = "#F1E7D8"
+FONT = "Microsoft YaHei UI"
+SCALES = [("迷你 (50%)", 0.5), ("很小 (65%)", 0.65), ("小 (80%)", 0.8),
+FOODS = [("小鱼干", "fish"), ("冰淇淋", "icecream"), ("热咖啡", "coffee")]
+class Bar(tk.Canvas):
+    def __init__(self, master, color: str, width: int = 196, height: int = 12):
+    def _round(self, x1, y1, x2, y2, r, fill):
+    def _draw(self, ratio: float) -> None:
+class StatusPanel:
+    def __init__(self, app):
+    def fit(self) -> None:
+    def place_near_pet(self) -> None:
+    def _build(self) -> None:
+    def _size_label(self) -> str:
+    def _on_size(self, _event=None) -> None:
+    def refresh(self) -> None:
+    def _refresh(self) -> None:
+    def close(self) -> None:
+def build_menu(app) -> tk.Menu:
+===== winutil.py
+ERROR_ALREADY_EXISTS = 183
+MONITOR_DEFAULTTONEAREST = 2
+SPI_GETWORKAREA = 0x0030
+class RECT(ctypes.Structure):
+class MONITORINFO(ctypes.Structure):
+def set_dpi_awareness() -> None:
+def single_instance(name: str = "Local\\DesktopPet.SingleInstance"):
+def message_box(text: str, title: str = "桌面宠物", flags: int = 0x00000040) -> None:
+def primary_work_area() -> tuple[int, int, int, int]:
+def work_area_at(x: float, y: float) -> tuple[int, int, int, int]:
+def _pythonw() -> str:
+def autostart_command(launcher: str) -> str:
+def set_autostart(enabled: bool, launcher: str, key_name: str = "DesktopPet") -> bool:
+def open_in_explorer(path: str) -> None:
+===== behavior.py
+WALK_SPEED = 52.0          # 设计像素/秒
+FOLLOW_SPEED = 92.0
+JUMP_TIME = 0.52
+class Ctx:
+class Pose:
+class Particle:
+class Brain:
+    def __init__(self, stats: Stats, auto_move: bool = True):
+    def greet(self) -> None:
+    def _love(self, amount: float) -> None:
+    def _touch_user(self) -> None:
+    def say(self, kind: str, duration: float = 2.4) -> None:
+    def on_press(self) -> bool:
+    def pat(self) -> None:
+    def poke(self) -> None:
+    def become_angry(self) -> None:
+    def double_click(self) -> None:
+    def drag_start(self) -> None:
+    def release(self, will_fall: bool, vx: float = 0.0, vy: float = 0.0) -> None:
+    def land(self, hard: bool = False) -> None:
+    def feed(self, kind: str = "fish") -> bool:
+    def play_now(self) -> bool:
+    def dance(self) -> bool:
+    def wash(self) -> bool:
+    def girl_arrived(self, side: int) -> None:
+    def girl_settled(self) -> None:
+    def girl_left(self) -> None:
+    def partner_touched(self) -> None:
+    def tick_love(self, dt: float, partner) -> None:
+    def _confess_to(self, partner) -> None:
+    def jump_rope(self, length: float = 3.4) -> bool:
+    def squeeze_start(self) -> None:
+    def squeeze_end(self) -> None:
+    def toggle_sleep(self) -> None:
+    def sleep(self) -> None:
+    def wake(self) -> None:
+    def _wake_silent(self) -> None:
+    def set_follow(self, enabled: bool) -> None:
+    def update(self, dt: float, ctx: Ctx) -> float:
+    def _enter(self, state: str, length: float) -> None:
+    def _do_walk(self, dt: float, ctx: Ctx) -> float:
+    def _do_jump(self) -> None:
+    def _do_play(self) -> None:
+    def _do_eat(self) -> None:
+    def _do_pat(self, ctx: Ctx) -> None:
+    def _do_shy(self) -> None:
+    def _do_date(self, dt: float) -> None:
+    def _do_sulk(self) -> None:
+    def _do_rope(self) -> None:
+    def _do_stretch(self) -> None:
+    def _do_burp(self) -> None:
+    def _do_yawn(self) -> None:
+    def _do_squeeze(self) -> None:
+    def _do_dance(self, dt: float) -> None:
+    def _do_wash(self, dt: float) -> None:
+    def _do_shiver(self) -> None:
+    def _do_angry(self) -> None:
+    def _do_dizzy(self) -> None:
+    def _update_anim(self, dt: float, ctx: Ctx) -> None:
+    def _auto_behaviour(self, dt: float, ctx: Ctx) -> None:
+    def _dragging_like(self) -> bool:
+    def _start_walk(self, ctx: Ctx) -> None:
+    def _burst(self, kind: str, count: int, cx: float, cy: float, speed: float = 30.0) -> None:
+    def _update_particles(self, dt: float) -> None:
+    def _gain_exp(self, amount: int) -> None:

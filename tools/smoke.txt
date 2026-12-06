@@ -1,0 +1,46 @@
+
+PASS  点头顶触发 pat
+PASS  双击触发 play
+PASS  喂小鱼干加饱食
+PASS  冰淇淋发冷发抖
+PASS  咖啡可能量开跳
+PASS  跳舞进入 dance 且有旋转
+PASS  洗澡冒泡泡
+PASS  连戳五下会生气
+PASS  生气有怒气粒子
+PASS  轻放进入下落
+PASS  能够落地
+PASS  落地后恢复
+PASS  快速甩出进入 fly
+PASS  甩飞带上了初速度
+PASS  甩飞后能停下来
+PASS  跟随开关生效
+PASS  跟着鼠标走起来
+PASS  睡眠状态
+PASS  睡觉闭眼
+PASS  点击叫醒
+PASS  存档可读回
+PASS  主循环 90 帧无异常
+PASS  长按进入 squeeze
+PASS  松手回 idle
+PASS  伸懒腰抬鳍
+PASS  打哈欠张嘴
+PASS  打嗝有反应
+PASS  摸头时脑袋跟着手歪
+PASS  跳绳能起跳
+PASS  跳完收绳回 idle
+PASS  滚轮放大体型
+PASS  缩放重建
+PASS  她能自己走过来
+PASS  她来了他会脸红
+PASS  她来了心动值涨
+PASS  他会自己示好
+PASS  心动够了他自己表白
+PASS  表白后她会脸红
+PASS  表白后是恋人
+PASS  待够了她会走
+PASS  走出屏幕就藏起来
+PASS  面板显示心动值
+PASS  面板有叫她来的按钮
+
+RESULT: SMOKE_OK

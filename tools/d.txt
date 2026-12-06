@@ -1,0 +1,14 @@
+﻿summon True
+t=0.0 state=incoming her=-326.2115082227948 target=2037.0 pet=1669.0 gap=-1995.2
+t=1.1 state=incoming her=-97.41847881608032 target=2037.0 pet=1669.0 gap=-1766.4
+t=2.1 state=incoming her=147.19794947792306 target=2037.0 pet=1669.0 gap=-1521.8
+t=3.1 state=incoming her=393.22298639882945 target=2037.0 pet=1669.0 gap=-1275.8
+t=4.2 state=incoming her=639.1363955350615 target=2037.0 pet=1669.0 gap=-1029.9
+t=5.2 state=incoming her=882.630618488886 target=2037.0 pet=1669.0 gap=-786.4
+t=6.2 state=incoming her=1113.2233505630945 target=2037.0 pet=1669.0 gap=-555.8
+t=7.3 state=incoming her=1364.606304485592 target=2037.0 pet=1669.0 gap=-304.4
+t=8.4 state=incoming her=1603.3224550023788 target=2037.0 pet=1669.0 gap=-65.7
+t=9.4 state=incoming her=1852.432833019022 target=2037.0 pet=1669.0 gap=183.4
+t=10.4 state=stay her=2036.9903147699758 target=2037.0 pet=1669.0 gap=368.0
+t=11.4 state=stay her=2036.9903147699758 target=2037.0 pet=1669.0 gap=368.0
+after pet->2: her=370.0 gap=368.0 state=stay

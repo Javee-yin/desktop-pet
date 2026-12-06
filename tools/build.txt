@@ -1,0 +1,98 @@
+﻿python.exe : 3712 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+所在位置 行:1 字符: 175
++ ... s\icon.txt; & $py -m PyInstaller --noconfirm --clean --onefile --wind ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (3712 INFO: PyIn... hooks: 2026.10:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+3713 INFO: Python: 3.13.17
+3762 INFO: Platform: Windows-11-10.0.26200-SP0
+3762 INFO: Python environment: C:\Users\86255\AppData\Local\Programs\Python\Python313
+3763 INFO: wrote D:\doubao\desktop-pet\DesktopPet.spec
+3789 INFO: Removing temporary files and cleaning cache in C:\Users\86255\AppData\Local\pyinstaller
+3794 INFO: Module search paths (PYTHONPATH):
+['D:\\doubao\\desktop-pet',
+ 'C:\\Users\\86255\\AppData\\Local\\Doubao\\Application\\app\\task-mode-resource\\python-packages',
+ 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Python313\\python313.zip',
+ 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Python313\\DLLs',
+ 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Python313\\Lib',
+ 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Python313',
+ 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages',
+ 'D:\\doubao\\desktop-pet']
+4299 INFO: checking Analysis
+4299 INFO: Building Analysis because Analysis-00.toc is non existent
+4299 INFO: Looking for Python shared library...
+4299 INFO: Using Python shared library: C:\Users\86255\AppData\Local\Programs\Python\Python313\python313.dll
+4299 INFO: Running Analysis Analysis-00.toc
+4299 INFO: Target bytecode optimization level: 0
+4299 INFO: Initializing module dependency graph...
+4327 INFO: Initializing module graph hook caches...
+4417 INFO: Analyzing modules for base_library.zip ...
+5817 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python
+\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+6271 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Pyt
+hon313\\Lib\\site-packages\\PyInstaller\\hooks'
+8082 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\P
+ython313\\Lib\\site-packages\\PyInstaller\\hooks'
+9922 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Py
+thon313\\Lib\\site-packages\\PyInstaller\\hooks'
+12912 INFO: Caching module dependency graph...
+12965 INFO: Analyzing D:\doubao\desktop-pet\start.pyw
+13047 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Py
+thon\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+13142 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+13491 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python
+\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+13575 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Pytho
+n\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+13624 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\
+\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+13742 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Pyt
+hon313\\Lib\\site-packages\\PyInstaller\\hooks'
+13879 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Pytho
+n\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+14333 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Pyt
+hon313\\Lib\\site-packages\\PyInstaller\\hooks'
+14417 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\86255\\AppData\\Local\\Pr
+ograms\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+14634 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\
+\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+15200 INFO: Processing module hooks (post-graph stage)...
+16155 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\86255\\AppData\\Local\\Pro
+grams\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+17136 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python
+\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+17147 INFO: Performing binary vs. data reclassification (927 entries)
+29513 INFO: Looking for ctypes DLLs
+29520 INFO: Analyzing run-time hooks ...
+29522 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Pyt
+hon313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+29544 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\86255\\AppData\\Local\\Programs\\Python\\Pyth
+on313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+29599 INFO: Creating base_library.zip...
+29624 INFO: Looking for dynamic libraries
+29961 INFO: Extra DLL search directories (AddDllDirectory): []
+29961 INFO: Extra DLL search directories (PATH): []
+30838 INFO: Warnings written to D:\doubao\desktop-pet\build\DesktopPet\warn-DesktopPet.txt
+30885 INFO: Graph cross-reference written to D:\doubao\desktop-pet\build\DesktopPet\xref-DesktopPet.html
+31044 INFO: checking PYZ
+31044 INFO: Building PYZ because PYZ-00.toc is non existent
+31044 INFO: Building PYZ (ZlibArchive) D:\doubao\desktop-pet\build\DesktopPet\PYZ-00.pyz
+31441 INFO: Building PYZ (ZlibArchive) D:\doubao\desktop-pet\build\DesktopPet\PYZ-00.pyz completed successfully.
+31559 INFO: checking PKG
+31559 INFO: Building PKG because PKG-00.toc is non existent
+31560 INFO: Building PKG (CArchive) DesktopPet.pkg
+38387 INFO: Building PKG (CArchive) DesktopPet.pkg completed successfully.
+38439 INFO: Bootloader C:\Users\86255\AppData\Local\Programs\Python\Python313\Lib\site-packages\PyInstaller\bootloader\
+Windows-64bit-intel\runw.exe
+38439 INFO: checking EXE
+38439 INFO: Building EXE because EXE-00.toc is non existent
+38439 INFO: Building EXE from EXE-00.toc
+38446 INFO: Copying bootloader EXE to D:\doubao\desktop-pet\dist\DesktopPet.exe
+38702 INFO: Copying icon to EXE
+38781 INFO: Copying 0 resources to EXE
+38781 INFO: Embedding manifest in EXE
+38852 INFO: Appending PKG archive to EXE
+39134 INFO: Fixing EXE headers
+39966 INFO: Building EXE from EXE-00.toc completed successfully.
+39989 INFO: Build complete! The results are available in: D:\doubao\desktop-pet\dist

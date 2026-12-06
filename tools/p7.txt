@@ -1,0 +1,2 @@
+﻿['yaw = float(getattr(pose, "spin", 0.0))', 'yaw += 0.30 if getattr(pose, "facing", 1) >= 0 else -0.30', 'yaw += 0.055 * math.sin(wp * 0.5)', 'a = {"yaw": yaw, "pitch": pitch, "roll": roll, "squash": squash,', 'd = (yaw - a["yaw"] + math.pi) % (2.0 * math.pi) - math.pi', 'a["yaw"] += d * (1.0 - math.exp(-dt / 0.085))', 'yaw=a["yaw"], pitch=a["pitch"], roll=a["roll"],']
+['spin: float = 0.0', 'self.pose.spin = 0.0', 'self.pose.spin = math.sin(self.state_time * 9.0) * 0.16', 'self.pose.spin = self.state_time * 9.0', 'self.pose.spin = math.sin(self.state_time * 3.0) * 0.25']

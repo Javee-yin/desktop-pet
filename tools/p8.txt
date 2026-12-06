@@ -1,0 +1,22 @@
+﻿143|    def _oval(self, cx, cy, rx, ry, fill, outline=None, width=1.6, facing=1):
+144|        x1, y1 = self._xy(cx - rx, cy - ry, facing)
+145|        x2, y2 = self._xy(cx + rx, cy + ry, facing)
+146|        if x1 > x2:
+147|            x1, x2 = x2, x1
+148|        if y1 > y2:
+149|            y1, y2 = y2, y1
+150|        return self.canvas.create_oval(
+151|            x1, y1, x2, y2, fill=fill,
+152|            outline=outline or "", width=(width * self.scale) if outline else 0,
+153|        )
+154|
+155|    def _poly(self, pts, fill, outline=None, width=1.8, facing=1, smooth=True):
+156|        coords: list[float] = []
+157|        for x, y in pts:
+158|            coords.extend(self._xy(x, y, facing))
+159|        return self.canvas.create_polygon(
+160|            *coords, fill=fill, outline=outline or "",
+161|            width=(width * self.scale) if outline else 0,
+162|            smooth=smooth, joinstyle="round",
+163|        )
+164|

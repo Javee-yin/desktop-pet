@@ -1,0 +1,2 @@
+﻿已生成 D:\doubao\desktop-pet\tools\love.png 1056x449
+面板 D:\doubao\desktop-pet\tools\panel_love.png 479x1154
